@@ -5,4 +5,4 @@ Welcome to the ThaumicSkies wiki! This wiki will contain all the information you
 * [Thaumcraft Help & Links]()
 * [Features & Changes]()
 * [Tips & Tricks]()
-* [Modlist]()
+* [Mods & Licensing](https://github.com/MyM-ModpackTeam/ThaumicSkies/wiki/Modlist)
