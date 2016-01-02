@@ -1,7 +1,7 @@
 Welcome to the ThaumicSkies wiki! This wiki will contain all the information you will need to play your way through the pack.
 
 # Additional Information
-* [Beginner's Guide]()
+* [Beginner's Guide](https://github.com/MyM-ModpackTeam/ThaumicSkies/wiki/Beginner's-Guide)
 * [Thaumcraft Help & Links]()
 * [Features & Changes]()
 * [Tips & Tricks]()
