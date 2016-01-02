@@ -3,6 +3,6 @@ Welcome to the ThaumicSkies wiki! This wiki will contain all the information you
 # Additional Information
 * [Beginner's Guide](https://github.com/MyM-ModpackTeam/ThaumicSkies/wiki/Beginner's-Guide)
 * [Thaumcraft Help & Links]()
-* [Features & Changes]()
+* [Features & Changes](https://github.com/MyM-ModpackTeam/ThaumicSkies/wiki/Features-&-Changes)
 * [Tips & Tricks]()
 * [Mods & Licensing](https://github.com/MyM-ModpackTeam/ThaumicSkies/wiki/Modlist)
