@@ -1,5 +1,3 @@
-# Beginner's Guide
-
 ### Provided Items
 #### Oak Saplings & Watering Can
 Pretty self explanatory. The **Oak Saplings** are there to grow trees and the **Watering Can** can be used to accelerate plant growth. This will provide wood which is the first resource you will need.
