@@ -1,4 +1,3 @@
-# Mods
 **Core Mods:**
 * AE2 Stuff  
 * Agricraft  
