@@ -12,7 +12,7 @@ The **Goggles of Revealing** are glasses made with Thaumometers. While wearing t
 #### Rosa Arcana & Mixed Crystal Block
 The **Rosa Arcana** is a researcher's best friend. This plant, when planted on a **Crystal Block**, will produce a fragment that can be consumed to gain research aspects. The fragment produced when planted on a **Mixed Crystal Block** will give 2 of each primal aspect when used. For additional information on aspects and research see the [Thaumcraft Help & Links](https://github.com/MyM-ModpackTeam/ThaumicSkies/wiki/Thaumcraft-Help-&-Links).
 
-![Rosa Arcana Thaumcraft Page](https://github.com/MyM-ModpackTeam/ThaumicSkies/blob/master/wiki/RosaArcana.png)
+![Rosa Arcana Thaumcraft Page](https://i.imgur.com/0h4jXlO.png)
 
 
 ### Brave New World
