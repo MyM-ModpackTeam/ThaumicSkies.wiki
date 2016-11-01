@@ -2,7 +2,7 @@
 * Lots of Magic and Tech Mods
 * Several Unknown/Uncommon Addons
 * Unique Ore Manufacturing
-* Liesurely Skyblock Experience
+* Leisurely Skyblock Experience
 * Recipe Changes
 * Forced Progression
 * Extreme Crafting for End-game Items
